@@ -61,6 +61,17 @@ node compare.mjs <API_TOKEN> 720p 5
 
 Edit `compare/prompts.json` to change the prompt. Results land in `compare/output/`. Use `720p` while testing: it works on every route and, on a grandfathered Runway Explore-mode account, generates without spending credits until Runway ends Explore mode on November 30, 2026. To try Seedance 2.5, set `model` to `seedance-2.5` on PixVerse or Dreamina, or `seedance-2-5` on Runway (see each endpoint's docs).
 
+## MCP servers
+
+Each of the four routes also has a hosted [Model Context Protocol](https://modelcontextprotocol.io) server, so an AI assistant such as the Claude app, ChatGPT, Claude Code, Cursor or VS Code Copilot can make Seedance videos on your own accounts. Nothing to install: add the endpoint and your useapi.net API token.
+
+| Route | MCP server | Endpoint |
+|---|---|---|
+| Dreamina | [Dreamina MCP server](https://useapi.net/docs/api-dreamina-v1/mcp?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) | `https://api.useapi.net/v1/dreamina/mcp` |
+| PixVerse | [PixVerse MCP server](https://useapi.net/docs/api-pixverse-v2/mcp?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) | `https://api.useapi.net/v2/pixverse/mcp` |
+| Runway | [Runway MCP server](https://useapi.net/docs/api-runwayml-v1/mcp?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) | `https://api.useapi.net/v1/runwayml/mcp` |
+| MiniMax | [MiniMax MCP server](https://useapi.net/docs/api-minimax-v1/mcp?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) | `https://api.useapi.net/v1/minimax/mcp` |
+
 ## About useapi.net
 
 [useapi.net](https://useapi.net/?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) is a third-party REST API for AI services. These routes run on your [PixVerse](https://app.pixverse.ai/subscribe), [Runway](https://runway.com/pricing), [Dreamina](https://dreamina.capcut.com/pricing/dreamina-price) and [Hailuo AI](https://hailuoai.video/subscribe/modal) (MiniMax) website subscriptions, so you spend those platforms' credits instead of metered developer-API pricing. On Seedance 2.0 at 1080p that lands below the official rate on every route billed yearly, and on PixVerse and Dreamina billed monthly. On Seedance 2.5 the Dreamina route takes real human faces and clips up to 180 seconds, and PixVerse or Runway billed yearly is cheaper at 1080p. See the [pricing article](https://useapi.net/docs/articles/seedance-2-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api), the [Sora 2 alternatives comparison](https://useapi.net/docs/articles/sora-2-api-alternatives?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api), the [Dreamina tutorial](https://useapi.net/docs/articles/dreamina-bash?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) and the [model matrix](https://useapi.net/model-matrix?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api).
