@@ -8,7 +8,7 @@ A sourced price dataset for Seedance 2.0 and Seedance 2.5 across the four useapi
 node price.mjs 1080p 5                 # Seedance 2.0, 5-second 1080p clip everywhere, plus the reseller field
 node price.mjs 4k 10                   # a 10-second 4K clip
 node price.mjs 720p 5
-node price.mjs 1080p 5 --model 2.5     # Seedance 2.5 (480p / 720p / 1080p, 4K on PixVerse and Dreamina Canada, up to 30s)
+node price.mjs 1080p 5 --model 2.5     # Seedance 2.5 (480p / 720p / 1080p, 4K on PixVerse and Dreamina, up to 30s)
 ```
 
 No account or token needed: it reads [`pricing.json`](./pricing.json).

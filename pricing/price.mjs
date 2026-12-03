@@ -4,7 +4,7 @@
 //
 //   node price.mjs [resolution] [duration] [--model 2.0|2.5]
 //     resolution: 480p | 720p | 1080p (default) | 4k | 2160p     duration: seconds, default 5
-//     --model   : 2.0 (default) or 2.5 — the official API stops Seedance 2.5 at 1080p, PixVerse and Dreamina (Canada) run it at 4K
+//     --model   : 2.0 (default) or 2.5 — the official API stops Seedance 2.5 at 1080p, PixVerse and Dreamina run it at 4K
 //
 // Full write-up: https://useapi.net/docs/articles/seedance-2-api-pricing
 

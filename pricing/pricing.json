@@ -92,7 +92,7 @@
     { "vendor": "fal.ai", "usd_per_5s": 3.41, "verdict": "the market's default, and still the most expensive ($0.682/s, ~82% over ByteDance)", "source": "https://fal.ai/models/bytedance/seedance-2.0/text-to-video" }
   ],
   "seedance_2_5": {
-    "_about": "Seedance 2.5 (launched after the July edition). Same units and field shapes as the 2.0 blocks above. 1080p max on the official API (no 4K there; WaveSpeedAI resells 2.5 at 4K, the useapi.net PixVerse route makes it at 2160p and the useapi.net Dreamina route on Canada accounts). ByteDance also sells Seedance 2.5 Flash at 480p/720p ($7.0 per million tokens), up to 30s per clip, up to 50 references (30 images, 10 videos, 10 audio). MiniMax does not carry it.",
+    "_about": "Seedance 2.5 (launched after the July edition). Same units and field shapes as the 2.0 blocks above. 1080p max on the official API (no 4K there; WaveSpeedAI resells 2.5 at 4K, the useapi.net PixVerse route makes it at 2160p and the useapi.net Dreamina route on US and Canada accounts). ByteDance also sells Seedance 2.5 Flash at 480p/720p ($7.0 per million tokens), up to 30s per clip, up to 50 references (30 images, 10 videos, 10 audio). MiniMax does not carry it.",
     "official": {
       "provider": "ByteDance (BytePlus ModelArk)",
       "billing": "per million tokens; tokens = width*height*24fps*seconds/1024",
@@ -135,7 +135,7 @@
         "max_duration_seconds": 30,
         "long_video_max_seconds": 180,
         "real_faces": true,
-        "notes": "Re-read 2026-11-12, no video input. 1080p runs on US and Canada accounts and costs more than the official rate; 4K runs on Canada accounts only, which the official API does not sell for Seedance 2.5. Accepts real faces (photographic portraits) on 2.5, and adds a long video mode (31-180s in one job) plus video edit, which the official API does not. Also on Dreamina: seedance-2.5-draft (480p drafts, then the same video at 1080p, or 4K on Canada) and seedance-2.5-flash (Canada only)."
+        "notes": "Re-read 2026-11-12, no video input. 1080p runs on US and Canada accounts and costs more than the official rate; 4K runs on US and Canada accounts (US since 2026-12-03). Accepts real faces (photographic portraits) on 2.5, and adds a long video mode (31-180s in one job) plus video edit, which the official API does not. Also on Dreamina: seedance-2.5-draft (480p drafts, then the same video at 1080p or 4K) and seedance-2.5-flash (US and Canada since 2026-12-03)."
       },
       "runway": {
         "docs": "https://useapi.net/docs/api-runwayml-v1/post-runwayml-videos-create",
