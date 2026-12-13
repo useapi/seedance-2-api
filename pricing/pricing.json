@@ -25,12 +25,12 @@
       "credits_per_second": { "480p": 20, "720p": 45, "1080p": 90, "2160p": 200 },
       "usd_per_second": { "480p": 0.080, "720p": 0.180, "1080p": 0.360, "2160p": 0.800 },
       "usd_per_second_yearly": { "480p": 0.064, "720p": 0.144, "1080p": 0.288, "2160p": 0.640 },
-      "plan_ultra": "PixVerse Ultra $199/mo (30,000 credits, $0.0066333/credit, $0.0049667 billed yearly), 50% off Seedance 2.0 by default",
-      "credits_per_second_ultra": { "480p": 10, "720p": 22.5, "1080p": 45, "2160p": 100 },
-      "usd_per_second_ultra": { "480p": 0.066333, "720p": 0.14925, "1080p": 0.2985, "2160p": 0.663333 },
-      "usd_per_second_ultra_yearly": { "480p": 0.049667, "720p": 0.11175, "1080p": 0.2235, "2160p": 0.496667 },
+      "plan_ultra": "PixVerse Ultra $199/mo (30,000 credits, $0.0066333/credit, $0.0049667 billed yearly), 40% off Seedance 2.0 by default",
+      "credits_per_second_ultra": { "480p": 12, "720p": 27, "1080p": 54, "2160p": 120 },
+      "usd_per_second_ultra": { "480p": 0.0796, "720p": 0.1791, "1080p": 0.3582, "2160p": 0.796 },
+      "usd_per_second_ultra_yearly": { "480p": 0.0596, "720p": 0.1341, "1080p": 0.2682, "2160p": 0.596 },
       "real_faces": true,
-      "notes": "Premium: $1.44 / 5s at 1080p and $3.20 at 4K billed yearly. Ultra (the _ultra fields) is the cheapest verified 1080p and 4K. PixVerse repriced the Seedance family and ended the Pro/Premium discount after July (was 60 credits/s at 1080p = $1.20 / 5s). Ultra ($199 / 30,000 credits as of 2026-11-15, 25,000 until about 2026-11-09) takes 50% off Seedance 2.0 unless the request sends relax_mode false (measured live 2026-11-15 through useapi.net), which pays the full price ($2.99 / 5s at 1080p): $1.49 / 5s at 1080p monthly and $1.12 billed yearly ($1,788 / 12 / 30,000 = $0.0049667 a credit), 4K $3.32 / $2.48 (PixVerse toc/products/list and subscribe page, re-read 2026-11-15)."
+      "notes": "Premium: $1.44 / 5s at 1080p and $3.20 at 4K billed yearly. Ultra billed yearly (the _ultra fields) is the cheapest verified 1080p and 4K. PixVerse repriced the Seedance family and ended the Pro/Premium discount after July (was 60 credits/s at 1080p = $1.20 / 5s). Ultra ($199 / 30,000 credits as of 2026-11-15, 25,000 until about 2026-11-09) takes 40% off Seedance 2.0 since 2026-12-08 (50% before) unless the request sends relax_mode false, which pays the full price ($2.99 / 5s at 1080p): $1.79 / 5s at 1080p monthly and $1.34 billed yearly ($1,788 / 12 / 30,000 = $0.0049667 a credit), 4K $3.98 / $2.98 (PixVerse toc/products/list, read 2026-12-08)."
     },
     "dreamina": {
       "docs": "https://useapi.net/docs/api-dreamina-v1/post-dreamina-videos",
@@ -74,7 +74,7 @@
     }
   },
   "third_party_1080p_5s": [
-    { "vendor": "useapi.net (PixVerse route)", "usd_per_5s": 1.12, "usd_per_5s_high": 1.80, "verdict": "our route — consumer-account credits, Ultra yearly to Premium monthly", "source": "https://useapi.net/docs/api-pixverse-v2/post-pixverse-videos-create-v4" },
+    { "vendor": "useapi.net (PixVerse route)", "usd_per_5s": 1.34, "usd_per_5s_high": 1.80, "verdict": "our route — consumer-account credits, Ultra yearly to Premium monthly", "source": "https://useapi.net/docs/api-pixverse-v2/post-pixverse-videos-create-v4" },
     { "vendor": "useapi.net (Runway route)", "usd_per_5s": 1.60, "usd_per_5s_high": 2.00, "verdict": "our route — Max plan, yearly to monthly", "source": "https://useapi.net/docs/api-runwayml-v1/post-runwayml-videos-create" },
     { "vendor": "useapi.net (Dreamina route)", "usd_per_5s": 1.78, "usd_per_5s_high": 1.83, "verdict": "our route: US Advanced billed yearly to Canada Advanced monthly, read 2026-11-12", "source": "https://useapi.net/docs/api-dreamina-v1/post-dreamina-videos" },
     { "vendor": "useapi.net (MiniMax route)", "usd_per_5s": 1.70, "usd_per_5s_high": 2.12, "verdict": "our route — Master yearly to Master monthly", "source": "https://useapi.net/docs/api-minimax-v1/post-minimax-videos-create" },
