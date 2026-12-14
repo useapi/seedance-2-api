@@ -8,9 +8,9 @@ Full write-up with the pricing math and sources: [Seedance 2.0 and 2.5 API Prici
 
 | Route / provider | Cost | Note |
 |---|---:|---|
-| useapi.net · PixVerse | $1.34 yearly · $1.79 monthly | PixVerse Ultra, the cheapest verified 1080p, and the cheapest 4K ($2.98 yearly). On Premium, $1.44 yearly · $1.80 monthly |
+| useapi.net · PixVerse | $1.34 yearly · $1.79 monthly | PixVerse Ultra, the cheapest verified 1080p billed yearly, and the cheapest 4K ($2.98 yearly). On Premium, $1.44 yearly · $1.80 monthly |
 | useapi.net · Runway | $1.60 yearly | Runway Max billed yearly, real faces, lighter moderation |
-| useapi.net · Dreamina | $1.78 yearly · $1.83 monthly | Dreamina Advanced, US billed yearly or Canada monthly |
+| useapi.net · Dreamina | $1.56 yearly · $1.64 monthly | Dreamina Advanced in the US, the cheapest verified 1080p on a monthly plan |
 | useapi.net · MiniMax | $1.70 yearly · $2.00 to $2.12 monthly | Hailuo AI Master billed yearly, Max or Master monthly, 4K plus a rich reference-image workflow, at MiniMax's limited-time 50% Seedance price |
 | Official ByteDance | $1.87 | the yardstick |
 | Segmind | $1.97 | the cheapest reseller, just above official |

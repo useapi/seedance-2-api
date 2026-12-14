@@ -30,7 +30,7 @@
       "usd_per_second_ultra": { "480p": 0.0796, "720p": 0.1791, "1080p": 0.3582, "2160p": 0.796 },
       "usd_per_second_ultra_yearly": { "480p": 0.0596, "720p": 0.1341, "1080p": 0.2682, "2160p": 0.596 },
       "real_faces": true,
-      "notes": "Premium: $1.44 / 5s at 1080p and $3.20 at 4K billed yearly. Ultra billed yearly (the _ultra fields) is the cheapest verified 1080p and 4K. PixVerse repriced the Seedance family and ended the Pro/Premium discount after July (was 60 credits/s at 1080p = $1.20 / 5s). Ultra ($199 / 30,000 credits as of 2026-11-15, 25,000 until about 2026-11-09) takes 40% off Seedance 2.0 since 2026-12-08 (50% before) unless the request sends relax_mode false, which pays the full price ($2.99 / 5s at 1080p): $1.79 / 5s at 1080p monthly and $1.34 billed yearly ($1,788 / 12 / 30,000 = $0.0049667 a credit), 4K $3.98 / $2.98 (PixVerse toc/products/list, read 2026-12-08)."
+      "notes": "Premium: $1.44 / 5s at 1080p and $3.20 at 4K billed yearly. Ultra billed yearly (the _ultra fields) is the cheapest verified 1080p and 4K on a yearly plan. PixVerse repriced the Seedance family and ended the Pro/Premium discount after July (was 60 credits/s at 1080p = $1.20 / 5s). Ultra ($199 / 30,000 credits as of 2026-11-15, 25,000 until about 2026-11-09) takes 40% off Seedance 2.0 since 2026-12-08 (50% before) unless the request sends relax_mode false, which pays the full price ($2.99 / 5s at 1080p): $1.79 / 5s at 1080p monthly and $1.34 billed yearly ($1,788 / 12 / 30,000 = $0.0049667 a credit), 4K $3.98 / $2.98 (PixVerse toc/products/list, read 2026-12-08)."
     },
     "dreamina": {
       "docs": "https://useapi.net/docs/api-dreamina-v1/post-dreamina-videos",
@@ -38,13 +38,13 @@
       "plan": "Dreamina CA Advanced C$109.99/mo (11,997 credits, ~$0.00644/credit at CAD/USD 0.7023)",
       "plan_yearly": "Dreamina CA Advanced billed yearly C$1,299.99/yr (11,997 credits/mo, ~$0.00634/credit)",
       "plan_us": "Dreamina US Advanced billed yearly $900/yr = $75/mo (8,645 credits/mo, $0.00868/credit; $79 billed monthly)",
-      "credits_per_second": { "720p": 23, "1080p": 57, "4k": 126 },
-      "credits_per_second_us": { "720p": 17, "1080p": 41, "4k": 98 },
-      "usd_per_second": { "720p": 0.1481, "1080p": 0.367, "4k": 0.8112 },
-      "usd_per_second_yearly": { "720p": 0.1459, "1080p": 0.3615, "4k": 0.799 },
-      "usd_per_second_us_yearly": { "720p": 0.1475, "1080p": 0.3557, "4k": 0.8502 },
+      "credits_per_second": { "720p": 19, "1080p": 51, "4k": 126 },
+      "credits_per_second_us": { "720p": 13, "1080p": 36, "4k": 98 },
+      "usd_per_second": { "720p": 0.1223, "1080p": 0.3284, "4k": 0.8112 },
+      "usd_per_second_yearly": { "720p": 0.1205, "1080p": 0.3234, "4k": 0.799 },
+      "usd_per_second_us_yearly": { "720p": 0.1128, "1080p": 0.3123, "4k": 0.8502 },
       "real_faces": false,
-      "notes": "Plan prices and credit rates re-read 2026-11-12 (Dreamina price list and price metadata, US and CA, unchanged since 2026-10-21), CAD converted at 0.7023. US accounts run 1080p and 4K too since 2026-10-23. 1080p is about $1.78 / 5s on US Advanced billed yearly, $1.81 on Canada yearly and $1.83 on Canada monthly ($1.87 on US monthly), against the official $1.87; 4K (from $3.99 / 5s on Canada yearly) costs more than the official $3.89. The 2.0 family rejects real human faces (Seedance 2.5 accepts them). Widest model range, the only route with the Seedance 1.x family."
+      "notes": "Plan prices and credit rates re-read 2026-12-13 (Dreamina price list and price metadata, US and CA), CAD converted at 0.7023. Dreamina lowered Seedance 2.0 at 720p and 1080p in December 2026. US accounts run 1080p and 4K too since 2026-10-23. 1080p is about $1.56 / 5s on US Advanced billed yearly, $1.62 on Canada yearly and $1.64 on either billed monthly (the cheapest verified 1080p on a monthly plan), against the official $1.87; 4K (from $3.99 / 5s on Canada yearly) costs more than the official $3.89. The 2.0 family rejects real human faces (Seedance 2.5 accepts them). Widest model range, the only route with the Seedance 1.x family."
     },
     "minimax": {
       "docs": "https://useapi.net/docs/api-minimax-v1/post-minimax-videos-create",
@@ -76,7 +76,7 @@
   "third_party_1080p_5s": [
     { "vendor": "useapi.net (PixVerse route)", "usd_per_5s": 1.34, "usd_per_5s_high": 1.80, "verdict": "our route — consumer-account credits, Ultra yearly to Premium monthly", "source": "https://useapi.net/docs/api-pixverse-v2/post-pixverse-videos-create-v4" },
     { "vendor": "useapi.net (Runway route)", "usd_per_5s": 1.60, "usd_per_5s_high": 2.00, "verdict": "our route — Max plan, yearly to monthly", "source": "https://useapi.net/docs/api-runwayml-v1/post-runwayml-videos-create" },
-    { "vendor": "useapi.net (Dreamina route)", "usd_per_5s": 1.78, "usd_per_5s_high": 1.83, "verdict": "our route: US Advanced billed yearly to Canada Advanced monthly, read 2026-11-12", "source": "https://useapi.net/docs/api-dreamina-v1/post-dreamina-videos" },
+    { "vendor": "useapi.net (Dreamina route)", "usd_per_5s": 1.56, "usd_per_5s_high": 1.64, "verdict": "our route: US Advanced billed yearly to Advanced monthly, read 2026-12-13", "source": "https://useapi.net/docs/api-dreamina-v1/post-dreamina-videos" },
     { "vendor": "useapi.net (MiniMax route)", "usd_per_5s": 1.70, "usd_per_5s_high": 2.12, "verdict": "our route — Master yearly to Master monthly", "source": "https://useapi.net/docs/api-minimax-v1/post-minimax-videos-create" },
     { "vendor": "Segmind", "usd_per_5s": 1.97, "verdict": "just above official ($8.105 per million tokens x 243,000 tokens at 1080p, re-read 2026-11-13); no reseller is below official", "source": "https://www.segmind.com/models/seedance-2.0/pricing" },
     { "vendor": "Official BytePlus", "usd_per_5s": 1.87, "verdict": "the yardstick, matched exactly by OpenRouter's passthrough", "source": "https://docs.byteplus.com/en/docs/ModelArk/1544106" },
@@ -127,15 +127,15 @@
         "plan": "Dreamina CA Advanced C$109.99/mo (~$0.00644/credit)",
         "plan_yearly": "Dreamina CA Advanced billed yearly (~$0.00634/credit)",
         "plan_us": "Dreamina US Advanced billed yearly $75/mo ($0.00868/credit)",
-        "credits_per_second": { "480p": 22, "720p": 38, "1080p": 117, "4k": 129 },
-        "credits_per_second_us": { "480p": 17, "720p": 37, "1080p": 91 },
-        "usd_per_second": { "480p": 0.1416, "720p": 0.2447, "1080p": 0.7533, "4k": 0.8306 },
-        "usd_per_second_yearly": { "480p": 0.1395, "720p": 0.241, "1080p": 0.7419, "4k": 0.818 },
-        "usd_per_second_us_yearly": { "480p": 0.1475, "720p": 0.321, "1080p": 0.7895 },
+        "credits_per_second": { "480p": 22, "720p": 37, "1080p": 96, "4k": 129 },
+        "credits_per_second_us": { "480p": 17, "720p": 37, "1080p": 67 },
+        "usd_per_second": { "480p": 0.1416, "720p": 0.2382, "1080p": 0.6181, "4k": 0.8306 },
+        "usd_per_second_yearly": { "480p": 0.1395, "720p": 0.2346, "1080p": 0.6088, "4k": 0.818 },
+        "usd_per_second_us_yearly": { "480p": 0.1475, "720p": 0.321, "1080p": 0.5813 },
         "max_duration_seconds": 30,
         "long_video_max_seconds": 180,
         "real_faces": true,
-        "notes": "Re-read 2026-11-12, no video input. 1080p runs on US and Canada accounts and costs more than the official rate; 4K runs on US and Canada accounts (US since 2026-12-03). Accepts real faces (photographic portraits) on 2.5, and adds a long video mode (31-180s in one job) plus video edit, which the official API does not. Also on Dreamina: seedance-2.5-draft (480p drafts, then the same video at 1080p or 4K) and seedance-2.5-flash (US and Canada since 2026-12-03)."
+        "notes": "Re-read 2026-12-13, no video input. 1080p runs on US and Canada accounts and costs more than the official rate; 4K runs on US and Canada accounts (US since 2026-12-03). Accepts real faces (photographic portraits) on 2.5, and adds a long video mode (31-180s in one job) plus video edit, which the official API does not. Also on Dreamina: seedance-2.5-draft (480p drafts, then the same video at 1080p or 4K) and seedance-2.5-flash (US and Canada since 2026-12-03)."
       },
       "runway": {
         "docs": "https://useapi.net/docs/api-runwayml-v1/post-runwayml-videos-create",
