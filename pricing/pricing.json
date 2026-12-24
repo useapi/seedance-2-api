@@ -1,5 +1,5 @@
 {
-  "_about": "Seedance 2.0 and 2.5 API pricing dataset. Verified 2026-11-13 (every route, the official API and every reseller re-read from live pages). Unit: USD per SECOND of output video, text-to-video, no video input, unless noted. Top-level official / useapi_routes / third_party_1080p_5s are Seedance 2.0 (schema unchanged since July); Seedance 2.5 lives in seedance_2_5. Prices shift monthly — re-check the source before relying. Full write-up: https://useapi.net/docs/articles/seedance-2-api-pricing",
+  "_about": "Seedance 2.0, 2.5 and 2.6 API pricing dataset. Every reseller and the official 2.0 and 2.5 rates verified 2026-11-13 from live pages, the four useapi.net routes re-read 2026-12-23, Seedance 2.6 added 2026-12-23. Unit: USD per SECOND of output video, text-to-video, no video input, unless noted. Top-level official / useapi_routes / third_party_1080p_5s are Seedance 2.0 (schema unchanged since July); Seedance 2.5 lives in seedance_2_5 and Seedance 2.6 in seedance_2_6. Prices shift monthly — re-check the source before relying. Full write-up: https://useapi.net/docs/articles/seedance-2-api-pricing",
   "verified": "2026-11-13",
   "previous_verified": "2026-11-12",
   "official": {
@@ -38,10 +38,10 @@
       "plan": "Dreamina CA Advanced C$109.99/mo (11,997 credits, ~$0.00644/credit at CAD/USD 0.7023)",
       "plan_yearly": "Dreamina CA Advanced billed yearly C$1,299.99/yr (11,997 credits/mo, ~$0.00634/credit)",
       "plan_us": "Dreamina US Advanced billed yearly $900/yr = $75/mo (8,645 credits/mo, $0.00868/credit; $79 billed monthly)",
-      "credits_per_second": { "720p": 19, "1080p": 51, "4k": 126 },
+      "credits_per_second": { "480p": 9, "720p": 19, "1080p": 51, "4k": 126 },
       "credits_per_second_us": { "720p": 13, "1080p": 36, "4k": 98 },
-      "usd_per_second": { "720p": 0.1223, "1080p": 0.3284, "4k": 0.8112 },
-      "usd_per_second_yearly": { "720p": 0.1205, "1080p": 0.3234, "4k": 0.799 },
+      "usd_per_second": { "480p": 0.0579, "720p": 0.1223, "1080p": 0.3284, "4k": 0.8112 },
+      "usd_per_second_yearly": { "480p": 0.0571, "720p": 0.1205, "1080p": 0.3234, "4k": 0.799 },
       "usd_per_second_us_yearly": { "720p": 0.1128, "1080p": 0.3123, "4k": 0.8502 },
       "real_faces": false,
       "notes": "Plan prices and credit rates re-read 2026-12-13 (Dreamina price list and price metadata, US and CA), CAD converted at 0.7023. Dreamina lowered Seedance 2.0 at 720p and 1080p in December 2026. US accounts run 1080p and 4K too since 2026-10-23. 1080p is about $1.56 / 5s on US Advanced billed yearly, $1.62 on Canada yearly and $1.64 on either billed monthly (the cheapest verified 1080p on a monthly plan), against the official $1.87; 4K (from $3.99 / 5s on Canada yearly) costs more than the official $3.89. The 2.0 family rejects real human faces (Seedance 2.5 accepts them). Widest model range, the only route with the Seedance 1.x family."
@@ -66,11 +66,11 @@
       "plan": "Runway Max $95/mo (9,500 credits, $0.01/credit)",
       "plan_yearly": "Runway Max billed yearly $76/mo (9,500 credits, $0.008/credit)",
       "usd_per_credit": { "monthly": 0.01, "yearly": 0.008 },
-      "credits_per_second": { "480p": 36, "720p": 36, "1080p": 40 },
-      "usd_per_second": { "480p": 0.360, "720p": 0.360, "1080p": 0.400, "720p_explore_legacy": 0.0 },
-      "usd_per_second_yearly": { "480p": 0.288, "720p": 0.288, "1080p": 0.320 },
+      "credits_per_second": { "480p": 14, "720p": 30, "1080p": 40 },
+      "usd_per_second": { "480p": 0.140, "720p": 0.300, "1080p": 0.400 },
+      "usd_per_second_yearly": { "480p": 0.112, "720p": 0.240, "1080p": 0.320 },
       "real_faces": true,
-      "notes": "Real faces with lighter moderation than Dreamina. 1080p = 40 credits/s ($2.00 / 5s on Max, $1.60 yearly); 480p/720p = 36 credits/s per the Runway cost calculator. Legacy exploreMode runs Seedance at 480p/720p without credits on older Unlimited accounts that already have Explore mode — Runway no longer enables it on new accounts, and it is slow (one clip at a time, ~10-15 min). Runway moves legacy Unlimited (Explore mode) accounts to Max on 2026-11-30, so the free Explore figures end then."
+      "notes": "Real faces with lighter moderation than Dreamina. 1080p = 40 credits/s ($2.00 / 5s on Max, $1.60 yearly); 720p = 30 and 480p = 14 credits/s (Runway's own price, read 2026-12-21; both were 36 before). exploreMode runs Seedance 2.0 at 480p/720p without credits on accounts that have Runway's Unlimited plan, which Runway no longer sells. It is slow, one clip at a time."
     }
   },
   "third_party_1080p_5s": [
@@ -91,14 +91,14 @@
     { "vendor": "fal.ai", "usd_per_5s": 3.41, "verdict": "the market's default, and still the most expensive ($0.682/s, ~82% over ByteDance)", "source": "https://fal.ai/models/bytedance/seedance-2.0/text-to-video" }
   ],
   "seedance_2_5": {
-    "_about": "Seedance 2.5 (launched after the July edition). Same units and field shapes as the 2.0 blocks above. 1080p max on the official API (no 4K there; WaveSpeedAI resells 2.5 at 4K, the useapi.net PixVerse route makes it at 2160p and the useapi.net Dreamina route on US and Canada accounts). ByteDance also sells Seedance 2.5 Flash at 480p/720p ($7.0 per million tokens), up to 30s per clip, up to 50 references (30 images, 10 videos, 10 audio). MiniMax does not carry it.",
+    "_about": "Seedance 2.5 (launched after the July edition). Same units and field shapes as the 2.0 blocks above. 4K on the official API since 2026-11-16; the useapi.net PixVerse route makes it at 2160p and the useapi.net Dreamina route at 4K on US and Canada accounts. ByteDance also sells Seedance 2.5 Flash at 480p/720p ($7.0 per million tokens), up to 30s per clip, up to 50 references (30 images, 10 videos, 10 audio). MiniMax does not carry it.",
     "official": {
       "provider": "ByteDance (BytePlus ModelArk)",
       "billing": "per million tokens; tokens = width*height*24fps*seconds/1024",
       "source": "https://docs.byteplus.com/en/docs/ModelArk/1544106",
       "guide": "https://docs.byteplus.com/en/docs/modelark/seedance-2-5",
       "usd_per_million_tokens_1080p": 11.7,
-      "usd_per_second": { "480p": 0.1028, "720p": 0.23112, "1080p": 0.5686 },
+      "usd_per_second": { "480p": 0.1028, "720p": 0.23112, "1080p": 0.5686, "4k": 0.9136 },
       "max_duration_seconds": 30,
       "prepaid_pack_min_usd": 32,
       "notes": "About 50% above Seedance 2.0 per token. A full 30s 1080p clip is about $17. Activation needs a $32 prepaid pack (90-day expiry, non-refundable). The 2.5 guide states it does not accept reference images or videos containing real human faces. Volcano Engine prices 2.5 at CNY 77 per million tokens at 1080p (China-only)."
@@ -146,7 +146,7 @@
         "usd_per_second_yearly": { "480p": 0.160, "720p": 0.240, "1080p": 0.544 },
         "max_duration_seconds": 30,
         "real_faces": true,
-        "notes": "1080p = 68 credits/s ($2.72 / 5s on Max billed yearly, against $2.84 official). Real faces with lighter moderation. On legacy Explore-mode accounts, runs 2.5 at 480p or 720p without credits until Runway ends Explore mode on 2026-11-30."
+        "notes": "1080p = 68 credits/s ($2.72 / 5s on Max billed yearly, against $2.84 official). Real faces with lighter moderation. On accounts that have Runway's Unlimited plan, which Runway no longer sells, exploreMode runs 2.5 at 480p or 720p without credits, up to 15 s."
       }
     },
     "third_party_1080p_5s": [
@@ -159,13 +159,68 @@
       { "vendor": "EvoLink", "usd_per_5s": 3.70, "verdict": "30-60% above official", "source": "https://evolink.ai/seedance-2-5" },
       { "vendor": "PiAPI", "usd_per_5s": 4.00, "verdict": "30-60% above official", "source": "https://piapi.ai/seedance-2-5" },
       { "vendor": "WaveSpeedAI", "usd_per_5s": 4.50, "verdict": "30-60% above official", "source": "https://wavespeed.ai/models/bytedance/seedance-2.5/text-to-video" },
-      { "vendor": "fal.ai", "usd_per_5s": 5.69, "verdict": "about 2x official; 1080p added by November 2026 ($0.0234 per 1,000 tokens), 720p about $2.37", "source": "https://fal.ai/models/bytedance/seedance-2.5/text-to-video" }
+      { "vendor": "fal.ai", "usd_per_5s": 5.69, "verdict": "about 2x official; 1080p added by November 2026 ($0.0234 per 1,000 tokens), 720p $2.31", "source": "https://fal.ai/models/bytedance/seedance-2.5/text-to-video" }
     ],
     "third_party_720p_only_5s": [
       { "vendor": "RunComfy", "usd_per_5s_720p": 1.53, "verdict": "now sold at a fixed 720p only (no 1080p), $1.53 for 5 s during a 35% promotion, re-read 2026-11-13", "source": "https://www.runcomfy.com/models/bytedance/seedance-2-5" },
       { "vendor": "Replicate", "usd_per_5s_720p": 1.16, "usd_per_5s_480p": 0.51, "verdict": "passes the official rate through exactly; no 1080p tier" },
       { "vendor": "OpenRouter", "usd_per_5s_720p": 1.16, "usd_per_5s_480p": 0.51, "verdict": "passes the official rate through exactly; no 1080p tier" }
     ]
+  },
+  "seedance_2_6": {
+    "_about": "Seedance 2.6, added 2026-12-23. Same units and field shapes as the 2.5 block: USD per second of output, text-to-video, no video input. The seconds of a reference video can be billed too. Runs on three useapi.net routes (MiniMax does not carry it), 4 to 30 seconds a clip. Route credits and plan prices: https://useapi.net/prices, read 2026-12-23. No reseller prices were read for 2.6. price.mjs covers 2.0 and 2.5 only.",
+    "official": {
+      "provider": "ByteDance (BytePlus ModelArk)",
+      "source": "https://docs.byteplus.com/en/docs/modelark/model-pricing",
+      "guide": "https://docs.byteplus.com/en/docs/modelark/seedance-2-6",
+      "usd_per_second": { "720p": 0.2528, "1080p": 0.622, "4k": 1.0108 },
+      "notes": "Read 2026-12-21 from ByteDance's billing examples for a 5 s, 16:9 clip without a video input: $1.264 at 720p, $3.110 at 1080p, $5.054 at 4K. The 2.6 guide states that 2.6 and 2.5 do not support directly uploading reference images or videos containing real human faces."
+    },
+    "useapi_routes": {
+      "dreamina": {
+        "docs": "https://useapi.net/docs/api-dreamina-v1/post-dreamina-videos",
+        "pricing_docs": "https://useapi.net/prices#services=dreamina",
+        "model": "seedance-2.6",
+        "plan": "Dreamina CA Advanced C$109.99/mo (11,997 credits, ~$0.00644/credit at CAD/USD 0.7023)",
+        "plan_yearly": "Dreamina CA Advanced billed yearly C$1,299.99/yr (~$0.00634/credit)",
+        "credits_per_second": { "720p": 48, "1080p": 130, "4k": 129 },
+        "usd_per_second": { "720p": 0.3091, "1080p": 0.837, "4k": 0.8306 },
+        "usd_per_second_yearly": { "720p": 0.3044, "1080p": 0.8244, "4k": 0.8181 },
+        "max_duration_seconds": 30,
+        "real_faces": true,
+        "notes": "Canada-region accounts only. The cheapest verified 4K Seedance 2.6: about $4.15 / 5s monthly and $4.09 yearly, against the official $5.05. At 720p and 1080p the official API is cheaper. Also on Dreamina: seedance-2.6-flash (9, 20 and 36 credits/s at 480p, 720p and 1080p)."
+      },
+      "pixverse": {
+        "docs": "https://useapi.net/docs/api-pixverse-v2/post-pixverse-videos-create-v4",
+        "pricing_docs": "https://useapi.net/prices#services=pixverse",
+        "model": "seedance-2.6",
+        "plan": "PixVerse Premium $60/mo ($0.004/credit)",
+        "plan_yearly": "PixVerse Premium yearly ($0.0032/credit)",
+        "credits_per_second": { "720p": 80, "1080p": 196, "2160p": 316 },
+        "usd_per_second": { "720p": 0.32, "1080p": 0.784, "2160p": 1.264 },
+        "usd_per_second_yearly": { "720p": 0.256, "1080p": 0.6272, "2160p": 1.0112 },
+        "plan_ultra": "PixVerse Ultra $199/mo (30,000 credits, $0.0066333/credit, $0.0049667 billed yearly), 20% off Seedance 2.6 by default",
+        "credits_per_second_ultra": { "720p": 64, "1080p": 156.8, "2160p": 252.8 },
+        "usd_per_second_ultra": { "720p": 0.4245, "1080p": 1.0401, "2160p": 1.6769 },
+        "usd_per_second_ultra_yearly": { "720p": 0.3179, "1080p": 0.7788, "2160p": 1.2556 },
+        "max_duration_seconds": 30,
+        "real_faces": null,
+        "notes": "No PixVerse plan is below the official rate for a 5 s Seedance 2.6 clip. Also on PixVerse: seedance-2.6-flash (20 and 41 credits/s at 720p and 1080p, 20% off on Ultra)."
+      },
+      "runway": {
+        "docs": "https://useapi.net/docs/api-runwayml-v1/post-runwayml-videos-create",
+        "pricing_docs": "https://useapi.net/prices#services=runwayml",
+        "model": "seedance-2-6",
+        "plan": "Runway Max $95/mo ($0.01/credit)",
+        "plan_yearly": "Runway Max yearly $76/mo ($0.008/credit)",
+        "credits_per_second": { "720p": 32, "1080p": 72, "4k": 117 },
+        "usd_per_second": { "720p": 0.32, "1080p": 0.72, "4k": 1.17 },
+        "usd_per_second_yearly": { "720p": 0.256, "1080p": 0.576, "4k": 0.936 },
+        "max_duration_seconds": 30,
+        "real_faces": true,
+        "notes": "Billed yearly, 1080p ($2.88 / 5s) and 4K ($4.68 / 5s) are under the official $3.11 and $5.05. Also on Runway: seedance-2-6-flash (13 and 26 credits/s at 720p and 1080p)."
+      }
+    }
   },
   "watch_for": [
     "'Turbo' / 'accelerated' variants that are not the standard model — e.g. a 1080p 5s Seedance 2.5 'turbo' clip at $1.10 under a name ByteDance does not publish, while the same site's standard Seedance 2.5 costs $4.50 (re-read 2026-11-13).",
