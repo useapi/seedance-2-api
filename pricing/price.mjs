@@ -1,10 +1,10 @@
 #!/usr/bin/env node
-// Seedance 2.0 / 2.5 cost calculator — prints $ per clip across the useapi.net routes (monthly and
+// Seedance 2.0 / 2.5 / 2.6 cost calculator — prints $ per clip across the useapi.net routes (monthly and
 // yearly plan), the official ByteDance API, and the third-party field, from pricing.json.
 //
-//   node price.mjs [resolution] [duration] [--model 2.0|2.5]
+//   node price.mjs [resolution] [duration] [--model 2.0|2.5|2.6]
 //     resolution: 480p | 720p | 1080p (default) | 4k | 2160p     duration: seconds, default 5
-//     --model   : 2.0 (default) or 2.5 (the Seedance 2.6 rates are in pricing.json under seedance_2_6)
+//     --model   : 2.0 (default), 2.5 or 2.6 (2.6 has no reseller prices)
 //
 // Full write-up: https://useapi.net/docs/articles/seedance-2-api-pricing
 
@@ -21,14 +21,14 @@ for (let i = 0; i < args.length; i++) {
   else if (a.startsWith('--model=')) MODEL = a.slice(8);
   else pos.push(a);
 }
-if (!['2.0', '2.5'].includes(MODEL)) { console.error(`Unknown --model ${MODEL} (use 2.0 or 2.5)`); process.exit(1); }
+if (!['2.0', '2.5', '2.6'].includes(MODEL)) { console.error(`Unknown --model ${MODEL} (use 2.0, 2.5 or 2.6)`); process.exit(1); }
 const RES = (pos[0] || '1080p').toLowerCase();
 const DUR = Number(pos[1] || 5);
-if (!Number.isFinite(DUR) || DUR <= 0) { console.error('Usage: node price.mjs [resolution] [duration] [--model 2.0|2.5]'); process.exit(1); }
+if (!Number.isFinite(DUR) || DUR <= 0) { console.error('Usage: node price.mjs [resolution] [duration] [--model 2.0|2.5|2.6]'); process.exit(1); }
 
 const p = JSON.parse(readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), 'pricing.json'), 'utf8'));
-const data = MODEL === '2.5'
-  ? p.seedance_2_5
+const data = MODEL !== '2.0'
+  ? p[`seedance_${MODEL.replace('.', '_')}`]
   : { official: p.official, useapi_routes: p.useapi_routes, third_party_1080p_5s: p.third_party_1080p_5s };
 
 // pricing.json keys 4K as "4k" (official, MiniMax, Dreamina) or "2160p" (PixVerse) — accept either.
@@ -37,7 +37,7 @@ const perSec = obj => { for (const k of KEYS) if (typeof obj?.[k] === 'number') 
 const clip = ps => ps == null ? null : ps * DUR;
 const fmt = v => (v == null ? '—' : `$${v.toFixed(2)}`).padStart(9);
 
-console.log(`\nSeedance ${MODEL} — cost of a ${DUR}s ${RES} clip (verified ${p.verified})\n`);
+console.log(`\nSeedance ${MODEL} — cost of a ${DUR}s ${RES} clip (verified ${data.verified ?? p.verified})\n`);
 
 const rows = [];
 for (const [k, r] of Object.entries(data.useapi_routes)) {
@@ -64,7 +64,7 @@ for (const r of rows) console.log(`  ${r.who.padEnd(31)} ${fmt(r.monthly)} ${fmt
 console.log('\n  "—" = not offered at this resolution, or no figure for that billing period.');
 console.log('  Route prices are the subscription cost of the credits a clip uses; yearly assumes you use the plan\'s credits.');
 
-if (RES === '1080p' && DUR === 5) {
+if (RES === '1080p' && DUR === 5 && data.third_party_1080p_5s) {
   console.log(`\n  Third-party field — Seedance ${MODEL}, 5s 1080p (verified ${p.verified}):`);
   console.log('  ' + '─'.repeat(78));
   for (const v of [...data.third_party_1080p_5s].sort((a, b) => a.usd_per_5s - b.usd_per_5s)) {

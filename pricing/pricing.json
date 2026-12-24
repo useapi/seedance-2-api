@@ -168,7 +168,8 @@
     ]
   },
   "seedance_2_6": {
-    "_about": "Seedance 2.6, added 2026-12-23. Same units and field shapes as the 2.5 block: USD per second of output, text-to-video, no video input. The seconds of a reference video can be billed too. Runs on three useapi.net routes (MiniMax does not carry it), 4 to 30 seconds a clip. Route credits and plan prices: https://useapi.net/prices, read 2026-12-23. No reseller prices were read for 2.6. price.mjs covers 2.0 and 2.5 only.",
+    "_about": "Seedance 2.6, added 2026-12-23. Same units and field shapes as the 2.5 block: USD per second of output, text-to-video, no video input. The seconds of a reference video can be billed too. Runs on three useapi.net routes (MiniMax does not carry it), 4 to 30 seconds a clip. Route credits and plan prices: https://useapi.net/prices, read 2026-12-23. No reseller prices were read for 2.6.",
+    "verified": "2026-12-23",
     "official": {
       "provider": "ByteDance (BytePlus ModelArk)",
       "source": "https://docs.byteplus.com/en/docs/modelark/model-pricing",

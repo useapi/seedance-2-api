@@ -71,14 +71,14 @@ A 5-second Seedance 2.5 clip costs less on these routes than on the official API
 
 Yearly prices assume you use the plan's credits.
 
-Run `node pricing/price.mjs 1080p 5` (or add `--model 2.5`) to reproduce the 2.0 and 2.5 numbers at any resolution and duration. The Seedance 2.6 rates are in [`pricing.json`](./pricing/pricing.json) under `seedance_2_6`.
+Run `node pricing/price.mjs 1080p 5` (or add `--model 2.5` or `--model 2.6`) to reproduce these numbers at any resolution and duration.
 
 ## Examples
 
 | Example | What it does | Docs |
 |---|---|---|
 | [`compare/`](./compare) | Send one prompt to all four Seedance 2.0 routes, poll, download, and print the cost and generation time per route | [PixVerse](https://useapi.net/docs/api-pixverse-v2/post-pixverse-videos-create-v4?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) · [Runway](https://useapi.net/docs/api-runwayml-v1/post-runwayml-videos-create?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) · [Dreamina](https://useapi.net/docs/api-dreamina-v1/post-dreamina-videos?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) · [MiniMax](https://useapi.net/docs/api-minimax-v1/post-minimax-videos-create?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) |
-| [`pricing/`](./pricing) | A sourced Seedance 2.6, 2.5 and 2.0 price dataset ([`pricing.json`](./pricing/pricing.json)) and a CLI cost calculator for 2.0 and 2.5 ([`price.mjs`](./pricing/price.mjs)) across every route and vendor | [pricing article](https://useapi.net/docs/articles/seedance-2-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) |
+| [`pricing/`](./pricing) | A sourced Seedance 2.6, 2.5 and 2.0 price dataset ([`pricing.json`](./pricing/pricing.json)) and a CLI cost calculator ([`price.mjs`](./pricing/price.mjs)) across every route and vendor | [pricing article](https://useapi.net/docs/articles/seedance-2-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) |
 
 ## Quick start
 
@@ -89,6 +89,7 @@ git clone https://github.com/useapi/seedance-2-api.git
 cd seedance-2-api
 node pricing/price.mjs 1080p 5               # Seedance 2.0 — no account needed
 node pricing/price.mjs 1080p 5 --model 2.5   # Seedance 2.5
+node pricing/price.mjs 4k 5 --model 2.6      # Seedance 2.6
 ```
 
 To generate real clips across all four routes, connect [PixVerse](https://useapi.net/docs/start-here/setup-pixverse?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api), [Runway](https://useapi.net/docs/start-here/setup-runwayml?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api), [Dreamina](https://useapi.net/docs/start-here/setup-dreamina?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api), and [MiniMax](https://useapi.net/docs/start-here/setup-minimax?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) accounts (one [$15/month subscription](https://useapi.net/docs/subscription?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) covers every useapi.net API and 3 accounts on each):
