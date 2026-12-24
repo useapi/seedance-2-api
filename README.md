@@ -20,9 +20,9 @@ Full write-up with the pricing math and sources: [Seedance 2.0 and 2.5 API Prici
 |---|---|---|---|---|---|
 | Seedance 2.6 | `seedance-2.6`, 720p to 4K, Canada accounts | `seedance-2.6`, 720p to 4K | `seedance-2-6`, 720p to 4K | No | [every plan](https://useapi.net/prices?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api#services=dreamina,pixverse,runwayml&go=seedance-2.6%7Cvideo) |
 | Seedance 2.6 Flash | `seedance-2.6-flash`, 480p to 1080p, Canada accounts | `seedance-2.6-flash`, 720p or 1080p | `seedance-2-6-flash`, 720p or 1080p | No | [every plan](https://useapi.net/prices?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api#services=dreamina,pixverse,runwayml&go=seedance-2.6-flash%7Cvideo) |
-| Seedance 2.5 | `seedance-2.5`, 480p to 4K | `seedance-2.5`, 480p to 4K | `seedance-2-5`, 480p to 1080p | No | [every plan](https://useapi.net/prices?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api#services=dreamina,pixverse,runwayml&go=seedance-2.5%7Cvideo) |
+| Seedance 2.5 | `seedance-2.5`, 480p to 4K | `seedance-2.5`, 480p to 4K | `seedance-2-5`, 480p or 720p, 1080p and 4K on some accounts | No | [every plan](https://useapi.net/prices?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api#services=dreamina,pixverse,runwayml&go=seedance-2.5%7Cvideo) |
 | Seedance 2.5 Flash | `seedance-2.5-flash`, 480p or 720p | `seedance-2.5-flash`, 480p or 720p | `seedance-2-5-flash`, 480p or 720p | No | [every plan](https://useapi.net/prices?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api#services=dreamina,pixverse,runwayml&go=seedance-2.5-flash%7Cvideo) |
-| Seedance 2.0 | `seedance-2.0`, up to 4K | `seedance-2.0`, up to 4K | `seedance-2`, up to 1080p | `Seedance-2.0`, up to 4K | [every plan](https://useapi.net/prices?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api#services=dreamina,pixverse,runwayml,minimax&go=seedance-2.0%7Cvideo) |
+| Seedance 2.0 | `seedance-2.0`, up to 4K | `seedance-2.0`, up to 4K | `seedance-2`, up to 4K | `Seedance-2.0`, up to 4K | [every plan](https://useapi.net/prices?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api#services=dreamina,pixverse,runwayml,minimax&go=seedance-2.0%7Cvideo) |
 | Seedance 2.0 Fast and Mini | Yes | Yes | Yes | Yes | [every plan](https://useapi.net/prices?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api#services=dreamina,pixverse,runwayml,minimax&go=seedance-2.0-fast%7Cvideo) |
 
 Seedance 2.6, 2.6 Flash, 2.5 and 2.5 Flash make 4 to 30 seconds, and 2.0 makes 4 to 15. Dreamina also makes long Seedance 2.5 videos of 31 to 180 seconds in one job.
@@ -122,7 +122,7 @@ Yes, through useapi.net on three routes: Dreamina, PixVerse and Runway, each on 
 
 ### How much does the Seedance 2.0 API cost?
 
-Through useapi.net, a 5-second 1080p clip costs $1.34 on PixVerse Ultra billed yearly, or $1.64 on Dreamina Advanced billed monthly, against $1.87 on ByteDance's own API. No reseller we checked in November 2026 was below ByteDance's price. The [pricing article](https://useapi.net/docs/articles/seedance-2-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) has all of them with sources.
+Through useapi.net, a 5-second 1080p clip costs $1.34 on PixVerse Ultra billed yearly, or $1.64 on Dreamina Advanced billed monthly, against $1.87 on ByteDance's own API. No reseller we checked in November 2026 was below ByteDance's price. The [pricing article](https://useapi.net/docs/articles/seedance-2-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) has all of them with sources. The [price calculator](https://useapi.net/prices?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api#calculator) works out the cost of your own request.
 
 ### Which Seedance API accepts real human faces?
 
