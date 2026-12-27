@@ -31,7 +31,7 @@ const data = MODEL !== '2.0'
   ? p[`seedance_${MODEL.replace('.', '_')}`]
   : { official: p.official, useapi_routes: p.useapi_routes, third_party_1080p_5s: p.third_party_1080p_5s };
 
-// pricing.json keys 4K as "4k" (official, MiniMax, Dreamina) or "2160p" (PixVerse) — accept either.
+// pricing.json keys 4K as "4k" (official, Dreamina) or "2160p" (PixVerse) — accept either.
 const KEYS = (RES === '4k' || RES === '2160p') ? ['4k', '2160p'] : [RES];
 const perSec = obj => { for (const k of KEYS) if (typeof obj?.[k] === 'number') return obj[k]; return null; };
 const clip = ps => ps == null ? null : ps * DUR;

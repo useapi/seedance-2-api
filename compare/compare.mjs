@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Same prompt, four Seedance 2.0 routes — PixVerse, Runway, Dreamina, MiniMax — through the
+// Same prompt, three Seedance 2.0 routes — PixVerse, Runway, Dreamina — through the
 // useapi.net API. Submits one text-to-video prompt to each, polls until the clip is ready,
 // downloads it, and prints the generation time and the per-clip cost from ../pricing/pricing.json.
 //
@@ -7,7 +7,7 @@
 //     resolution : 480p | 720p (default) | 1080p     duration: seconds, default 5
 //
 // Optional env for multi-account setups (omit if you have one account per service):
-//   PIXVERSE_EMAIL  RUNWAY_EMAIL  DREAMINA_ACCOUNT  MINIMAX_ACCOUNT
+//   PIXVERSE_EMAIL  RUNWAY_EMAIL  DREAMINA_ACCOUNT
 //
 // Full pricing write-up: https://useapi.net/docs/articles/seedance-2-api-pricing
 
@@ -91,19 +91,6 @@ const routes = [
       const r = await api('GET', `https://api.useapi.net/v1/dreamina/videos/${id}`);
       if (r.json.status === 'failed') throw new Error('dreamina job failed');
       return r.json.status === 'completed' ? { url: r.json.response?.videoUrl } : null;
-    } },
-  { key: 'minimax', name: 'MiniMax', model: 'Seedance-2.0',
-    submit: async () => {
-      const body = { model: 'Seedance-2.0', prompt, resolution: RES.replace('p', ''), duration: DUR, aspectRatio: '16:9' };
-      if (process.env.MINIMAX_ACCOUNT) body.account = process.env.MINIMAX_ACCOUNT;
-      const r = await api('POST', 'https://api.useapi.net/v1/minimax/videos/create', body);
-      if (r.status >= 300) throw new Error(JSON.stringify(r.json).slice(0, 200));
-      return r.json.videoId;
-    },
-    poll: async id => {
-      const r = await api('GET', `https://api.useapi.net/v1/minimax/videos/${id}`);
-      if (r.json.status === 3) throw new Error('minimax video failed');
-      return r.json.status === 2 ? { url: r.json.downloadURL || r.json.videoURL } : null;
     } },
 ];
 

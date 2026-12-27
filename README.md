@@ -1,6 +1,6 @@
-# Seedance API examples and prices: Seedance 2.6, 2.5 and 2.0 four ways (useapi.net)
+# Seedance API examples and prices: Seedance 2.6, 2.5 and 2.0 three ways (useapi.net)
 
-Runnable examples and a sourced price dataset for ByteDance's Seedance 2.6, 2.5 and 2.0 video models, run through [useapi.net](https://useapi.net/?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api), a third-party REST API. One useapi.net token runs Seedance on four platforms, each with your website subscription there: [Dreamina](https://useapi.net/docs/api-dreamina-v1?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api), [PixVerse](https://useapi.net/docs/api-pixverse-v2?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api), [Runway](https://useapi.net/docs/api-runwayml-v1?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) and [MiniMax](https://useapi.net/docs/api-minimax-v1?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api).
+Runnable examples and a sourced price dataset for ByteDance's Seedance 2.6, 2.5 and 2.0 video models, run through [useapi.net](https://useapi.net/?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api), a third-party REST API. One useapi.net token runs Seedance on three platforms, each with your website subscription there: [Dreamina](https://useapi.net/docs/api-dreamina-v1?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api), [PixVerse](https://useapi.net/docs/api-pixverse-v2?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) and [Runway](https://useapi.net/docs/api-runwayml-v1?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api).
 
 [<img src="https://media.useapi.net/blog/2026-04-02-260402/seedance-2.0-prompt-9-16-poster.jpg" width="320" alt="Frame of a Seedance 2.0 video made on the Dreamina route: a blonde woman holds an iced drink in front of a coffee shop and talks to the camera">](https://useapi.net/docs/articles/seedance-2-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api#examples)
 
@@ -16,14 +16,14 @@ Full write-up with the pricing math and sources: [Seedance 2.0 and 2.5 API Prici
 
 ## Which route runs which Seedance model
 
-| Model | [Dreamina](https://useapi.net/docs/api-dreamina-v1?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api#models) | [PixVerse](https://useapi.net/docs/api-pixverse-v2?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api#models) | [Runway](https://useapi.net/docs/api-runwayml-v1?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api#models) | [MiniMax](https://useapi.net/docs/api-minimax-v1?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api#models) | Prices |
-|---|---|---|---|---|---|
-| Seedance 2.6 | `seedance-2.6`, 720p to 4K, Canada accounts | `seedance-2.6`, 720p to 4K | `seedance-2-6`, 720p to 4K | No | [every plan](https://useapi.net/prices?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api#services=dreamina,pixverse,runwayml&go=seedance-2.6%7Cvideo) |
-| Seedance 2.6 Flash | `seedance-2.6-flash`, 480p to 1080p, Canada accounts | `seedance-2.6-flash`, 720p or 1080p | `seedance-2-6-flash`, 720p or 1080p | No | [every plan](https://useapi.net/prices?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api#services=dreamina,pixverse,runwayml&go=seedance-2.6-flash%7Cvideo) |
-| Seedance 2.5 | `seedance-2.5`, 480p to 4K | `seedance-2.5`, 480p to 4K | `seedance-2-5`, 480p or 720p, 1080p and 4K on some accounts | No | [every plan](https://useapi.net/prices?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api#services=dreamina,pixverse,runwayml&go=seedance-2.5%7Cvideo) |
-| Seedance 2.5 Flash | `seedance-2.5-flash`, 480p or 720p | `seedance-2.5-flash`, 480p or 720p | `seedance-2-5-flash`, 480p or 720p | No | [every plan](https://useapi.net/prices?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api#services=dreamina,pixverse,runwayml&go=seedance-2.5-flash%7Cvideo) |
-| Seedance 2.0 | `seedance-2.0`, up to 4K | `seedance-2.0`, up to 4K | `seedance-2`, up to 4K | `Seedance-2.0`, up to 4K | [every plan](https://useapi.net/prices?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api#services=dreamina,pixverse,runwayml,minimax&go=seedance-2.0%7Cvideo) |
-| Seedance 2.0 Fast and Mini | Yes | Yes | Yes | Yes | [every plan](https://useapi.net/prices?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api#services=dreamina,pixverse,runwayml,minimax&go=seedance-2.0-fast%7Cvideo) |
+| Model | [Dreamina](https://useapi.net/docs/api-dreamina-v1?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api#models) | [PixVerse](https://useapi.net/docs/api-pixverse-v2?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api#models) | [Runway](https://useapi.net/docs/api-runwayml-v1?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api#models) | Prices |
+|---|---|---|---|---|
+| Seedance 2.6 | `seedance-2.6`, 720p to 4K, Canada accounts | `seedance-2.6`, 720p to 4K | `seedance-2-6`, 720p to 4K | [every plan](https://useapi.net/prices?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api#services=dreamina,pixverse,runwayml&go=seedance-2.6%7Cvideo) |
+| Seedance 2.6 Flash | `seedance-2.6-flash`, 480p to 1080p, Canada accounts | `seedance-2.6-flash`, 720p or 1080p | `seedance-2-6-flash`, 720p or 1080p | [every plan](https://useapi.net/prices?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api#services=dreamina,pixverse,runwayml&go=seedance-2.6-flash%7Cvideo) |
+| Seedance 2.5 | `seedance-2.5`, 480p to 4K | `seedance-2.5`, 480p to 4K | `seedance-2-5`, 480p or 720p, 1080p and 4K on some accounts | [every plan](https://useapi.net/prices?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api#services=dreamina,pixverse,runwayml&go=seedance-2.5%7Cvideo) |
+| Seedance 2.5 Flash | `seedance-2.5-flash`, 480p or 720p | `seedance-2.5-flash`, 480p or 720p | `seedance-2-5-flash`, 480p or 720p | [every plan](https://useapi.net/prices?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api#services=dreamina,pixverse,runwayml&go=seedance-2.5-flash%7Cvideo) |
+| Seedance 2.0 | `seedance-2.0`, up to 4K | `seedance-2.0`, up to 4K | `seedance-2`, up to 4K | [every plan](https://useapi.net/prices?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api#services=dreamina,pixverse,runwayml&go=seedance-2.0%7Cvideo) |
+| Seedance 2.0 Fast and Mini | Yes | Yes | Yes | [every plan](https://useapi.net/prices?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api#services=dreamina,pixverse,runwayml&go=seedance-2.0-fast%7Cvideo) |
 
 Seedance 2.6, 2.6 Flash, 2.5 and 2.5 Flash make 4 to 30 seconds, and 2.0 makes 4 to 15. Dreamina also makes long Seedance 2.5 videos of 31 to 180 seconds in one job.
 
@@ -47,13 +47,12 @@ At 1080p, the same 5 seconds cost $2.88 on Runway Max billed yearly, against $3.
 | useapi.net · PixVerse | $1.34 yearly · $1.79 monthly | PixVerse Ultra, the cheapest verified 1080p billed yearly, and the cheapest 4K ($2.98 yearly). On Premium, $1.44 yearly · $1.80 monthly |
 | useapi.net · Runway | $1.60 yearly | Runway Max billed yearly, real faces, lighter moderation |
 | useapi.net · Dreamina | $1.56 yearly · $1.64 monthly | Dreamina Advanced in the US, the cheapest verified 1080p on a monthly plan |
-| useapi.net · MiniMax | $1.70 yearly · $2.00 to $2.12 monthly | Hailuo AI Master billed yearly, Max or Master monthly, 4K plus a rich reference-image workflow, at MiniMax's limited-time 50% Seedance price |
 | Official ByteDance | $1.87 | the yardstick |
 | Segmind | $1.97 | the cheapest reseller, just above official |
 | Replicate | $2.25 | official model badge |
 | fal.ai | $3.41 | the market default, and still the most expensive |
 
-In July the PixVerse route was $1.20 a clip. PixVerse has since repriced Seedance and ended its Pro and Premium discount, so on Premium it is now $1.80 on a monthly plan and $1.44 billed yearly. PixVerse Ultra ($199 for 30,000 credits a month) takes 40% off Seedance 2.0 unless the request sends `relax_mode: false`, which pays the full price, so a clip costs $1.79, or $1.34 billed yearly (as of December 2026). At 4K, PixVerse billed yearly ($2.98 on Ultra, $3.20 on Premium) and MiniMax billed yearly ($3.39) come in under the official $3.89. Each route price is the website subscription's cost for the credits that clip uses, and yearly prices assume you use the plan's credits.
+In July the PixVerse route was $1.20 a clip. PixVerse has since repriced Seedance and ended its Pro and Premium discount, so on Premium it is now $1.80 on a monthly plan and $1.44 billed yearly. PixVerse Ultra ($199 for 30,000 credits a month) takes 40% off Seedance 2.0 unless the request sends `relax_mode: false`, which pays the full price, so a clip costs $1.79, or $1.34 billed yearly (as of December 2026). At 4K, PixVerse billed yearly ($2.98 on Ultra, $3.20 on Premium) comes in under the official $3.89. Each route price is the website subscription's cost for the credits that clip uses, and yearly prices assume you use the plan's credits.
 
 ## Seedance 2.5 price: real faces and clips past 30 seconds
 
@@ -77,7 +76,7 @@ Run `node pricing/price.mjs 1080p 5` (or add `--model 2.5` or `--model 2.6`) to 
 
 | Example | What it does | Docs |
 |---|---|---|
-| [`compare/`](./compare) | Send one prompt to all four Seedance 2.0 routes, poll, download, and print the cost and generation time per route | [PixVerse](https://useapi.net/docs/api-pixverse-v2/post-pixverse-videos-create-v4?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) · [Runway](https://useapi.net/docs/api-runwayml-v1/post-runwayml-videos-create?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) · [Dreamina](https://useapi.net/docs/api-dreamina-v1/post-dreamina-videos?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) · [MiniMax](https://useapi.net/docs/api-minimax-v1/post-minimax-videos-create?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) |
+| [`compare/`](./compare) | Send one prompt to all three Seedance 2.0 routes, poll, download, and print the cost and generation time per route | [PixVerse](https://useapi.net/docs/api-pixverse-v2/post-pixverse-videos-create-v4?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) · [Runway](https://useapi.net/docs/api-runwayml-v1/post-runwayml-videos-create?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) · [Dreamina](https://useapi.net/docs/api-dreamina-v1/post-dreamina-videos?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) |
 | [`pricing/`](./pricing) | A sourced Seedance 2.6, 2.5 and 2.0 price dataset ([`pricing.json`](./pricing/pricing.json)) and a CLI cost calculator ([`price.mjs`](./pricing/price.mjs)) across every route and vendor | [pricing article](https://useapi.net/docs/articles/seedance-2-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) |
 
 ## Quick start
@@ -92,7 +91,7 @@ node pricing/price.mjs 1080p 5 --model 2.5   # Seedance 2.5
 node pricing/price.mjs 4k 5 --model 2.6      # Seedance 2.6
 ```
 
-To generate real clips across all four routes, connect [PixVerse](https://useapi.net/docs/start-here/setup-pixverse?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api), [Runway](https://useapi.net/docs/start-here/setup-runwayml?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api), [Dreamina](https://useapi.net/docs/start-here/setup-dreamina?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api), and [MiniMax](https://useapi.net/docs/start-here/setup-minimax?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) accounts (one [$15/month subscription](https://useapi.net/docs/subscription?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) covers every useapi.net API and 3 accounts on each):
+To generate real clips across all three routes, connect [PixVerse](https://useapi.net/docs/start-here/setup-pixverse?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api), [Runway](https://useapi.net/docs/start-here/setup-runwayml?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) and [Dreamina](https://useapi.net/docs/start-here/setup-dreamina?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) accounts (one [$15/month subscription](https://useapi.net/docs/subscription?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) covers every useapi.net API and 3 accounts on each):
 
 ```bash
 cd compare
@@ -103,14 +102,13 @@ Edit `compare/prompts.json` to change the prompt. Results land in `compare/outpu
 
 ## MCP servers
 
-Each of the four routes also has a hosted [Model Context Protocol](https://modelcontextprotocol.io) server, so an AI assistant such as the Claude app, ChatGPT, Claude Code, Cursor or VS Code Copilot can make Seedance videos on your own accounts. Nothing to install: add the endpoint and your useapi.net API token.
+Each of the three routes also has a hosted [Model Context Protocol](https://modelcontextprotocol.io) server, so an AI assistant such as the Claude app, ChatGPT, Claude Code, Cursor or VS Code Copilot can make Seedance videos on your own accounts. Nothing to install: add the endpoint and your useapi.net API token.
 
 | Route | MCP server | Endpoint |
 |---|---|---|
 | Dreamina | [Dreamina MCP server](https://useapi.net/docs/api-dreamina-v1/mcp?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) | `https://api.useapi.net/v1/dreamina/mcp` |
 | PixVerse | [PixVerse MCP server](https://useapi.net/docs/api-pixverse-v2/mcp?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) | `https://api.useapi.net/v2/pixverse/mcp` |
 | Runway | [Runway MCP server](https://useapi.net/docs/api-runwayml-v1/mcp?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) | `https://api.useapi.net/v1/runwayml/mcp` |
-| MiniMax | [MiniMax MCP server](https://useapi.net/docs/api-minimax-v1/mcp?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) | `https://api.useapi.net/v1/minimax/mcp` |
 
 ## Common questions
 
@@ -126,11 +124,11 @@ Through useapi.net, a 5-second 1080p clip costs $1.34 on PixVerse Ultra billed y
 
 ### Which Seedance API accepts real human faces?
 
-Through useapi.net, the Dreamina route takes photos of real people on Seedance 2.6 and 2.5, and the PixVerse, Runway and MiniMax routes take them on Seedance 2.0. ByteDance's own API refuses photos and videos of real faces that you send directly, as its [Seedance 2.6 guide](https://docs.byteplus.com/en/docs/modelark/seedance-2-6) says.
+Through useapi.net, the Dreamina route takes photos of real people on Seedance 2.6 and 2.5, and the PixVerse and Runway routes take them on Seedance 2.0. ByteDance's own API refuses photos and videos of real faces that you send directly, as its [Seedance 2.6 guide](https://docs.byteplus.com/en/docs/modelark/seedance-2-6) says.
 
 ### Do I need a BytePlus account or a Seedance API key?
 
-No, through useapi.net you use one [API token](https://useapi.net/docs/start-here/setup-useapi?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) for all four routes, and connect the Dreamina, PixVerse, Runway or MiniMax account you already pay for. BytePlus asks for about $30 up front, as a balance or a prepaid pack, before Seedance runs there (as of December 2026).
+No, through useapi.net you use one [API token](https://useapi.net/docs/start-here/setup-useapi?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) for all three routes, and connect the Dreamina, PixVerse or Runway account you already pay for. BytePlus asks for about $30 up front, as a balance or a prepaid pack, before Seedance runs there (as of December 2026).
 
 ## Tutorials and sister repos
 
@@ -138,17 +136,17 @@ No, through useapi.net you use one [API token](https://useapi.net/docs/start-her
 - [How to Generate AI Video with Seedance 2.5 and 2.0 via the Dreamina API](https://useapi.net/docs/articles/dreamina-bash?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api)
 - [How to Draft Seedance 2.5 Videos at 480p and Finish Them in 1080p or 4K](https://useapi.net/docs/articles/dreamina-seedance-2-5-draft?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api)
 - [Sora 2 API Alternatives Compared, With Code](https://useapi.net/docs/articles/sora-2-api-alternatives?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api)
-- More examples for each route: [dreamina-api](https://github.com/useapi/dreamina-api), [pixverse-api](https://github.com/useapi/pixverse-api), [runway-api](https://github.com/useapi/runway-api) and [minimax-api](https://github.com/useapi/minimax-api)
+- More examples for each route: [dreamina-api](https://github.com/useapi/dreamina-api), [pixverse-api](https://github.com/useapi/pixverse-api) and [runway-api](https://github.com/useapi/runway-api)
 
 ## About useapi.net
 
-[useapi.net](https://useapi.net/?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) is a third-party REST API for AI services. These routes run on your [PixVerse](https://app.pixverse.ai/subscribe), [Runway](https://runway.com/pricing), [Dreamina](https://dreamina.capcut.com/pricing/dreamina-price) and [Hailuo AI](https://hailuoai.video/subscribe/modal) (MiniMax) website subscriptions, so you spend those platforms' credits instead of metered developer-API pricing. On Seedance 2.0 at 1080p that lands below the official rate on every route billed yearly, and on PixVerse and Dreamina billed monthly. On Seedance 2.5 the Dreamina route takes real human faces and clips up to 180 seconds, and PixVerse or Runway billed yearly is cheaper at 1080p. On Seedance 2.6 in 4K, the Dreamina route is cheaper on a monthly or a yearly plan, and Runway on a yearly one. See the [pricing article](https://useapi.net/docs/articles/seedance-2-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api), the [Sora 2 alternatives comparison](https://useapi.net/docs/articles/sora-2-api-alternatives?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api), the [Dreamina tutorial](https://useapi.net/docs/articles/dreamina-bash?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) and the [model matrix](https://useapi.net/model-matrix?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api).
+[useapi.net](https://useapi.net/?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) is a third-party REST API for AI services. These routes run on your [PixVerse](https://app.pixverse.ai/subscribe), [Runway](https://runway.com/pricing) and [Dreamina](https://dreamina.capcut.com/pricing/dreamina-price) website subscriptions, so you spend those platforms' credits instead of metered developer-API pricing. On Seedance 2.0 at 1080p that lands below the official rate on every route billed yearly, and on PixVerse and Dreamina billed monthly. On Seedance 2.5 the Dreamina route takes real human faces and clips up to 180 seconds, and PixVerse or Runway billed yearly is cheaper at 1080p. On Seedance 2.6 in 4K, the Dreamina route is cheaper on a monthly or a yearly plan, and Runway on a yearly one. See the [pricing article](https://useapi.net/docs/articles/seedance-2-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api), the [Sora 2 alternatives comparison](https://useapi.net/docs/articles/sora-2-api-alternatives?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api), the [Dreamina tutorial](https://useapi.net/docs/articles/dreamina-bash?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) and the [model matrix](https://useapi.net/model-matrix?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api).
 
-Are these APIs working right now? See the status page for [PixVerse](https://useapi.net/status?api=pixverse&utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api), [Runway](https://useapi.net/status?api=runwayml&utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api), [Dreamina](https://useapi.net/status?api=dreamina&utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) and [MiniMax](https://useapi.net/status?api=minimax&utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api). Yesterday's success rates and job times for PixVerse across all customers are in the [daily stats](https://useapi.net/docs/account-management/get-stats-daily?type=pixverse&utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api).
+Are these APIs working right now? See the status page for [PixVerse](https://useapi.net/status?api=pixverse&utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api), [Runway](https://useapi.net/status?api=runwayml&utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api) and [Dreamina](https://useapi.net/status?api=dreamina&utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api). Yesterday's success rates and job times for PixVerse across all customers are in the [daily stats](https://useapi.net/docs/account-management/get-stats-daily?type=pixverse&utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api).
 
 Visit our [Discord Server](https://discord.gg/w28uK3cnmF) or [Telegram Channel](https://t.me/use_api) for support. Guides and demos on the [YouTube Channel](https://www.youtube.com/@useapi-net).
 
-The prices of our four routes were read again on December 23, 2026, ByteDance's Seedance 2.6 prices on December 21, and every reseller on November 13 (first published July 21, 2026). This market moves monthly, so re-check the source before relying on any figure.
+The prices of our three routes were read again on December 23, 2026, ByteDance's Seedance 2.6 prices on December 21, and every reseller on November 13 (first published July 21, 2026). This market moves monthly, so re-check the source before relying on any figure.
 
 ## License
 

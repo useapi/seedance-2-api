@@ -1,5 +1,5 @@
 {
-  "_about": "Seedance 2.0, 2.5 and 2.6 API pricing dataset. Every reseller and the official 2.0 and 2.5 rates verified 2026-11-13 from live pages, the four useapi.net routes re-read 2026-12-23, Seedance 2.6 added 2026-12-23. Unit: USD per SECOND of output video, text-to-video, no video input, unless noted. Top-level official / useapi_routes / third_party_1080p_5s are Seedance 2.0 (schema unchanged since July); Seedance 2.5 lives in seedance_2_5 and Seedance 2.6 in seedance_2_6. Prices shift monthly — re-check the source before relying. Full write-up: https://useapi.net/docs/articles/seedance-2-api-pricing",
+  "_about": "Seedance 2.0, 2.5 and 2.6 API pricing dataset. Every reseller and the official 2.0 and 2.5 rates verified 2026-11-13 from live pages, the three useapi.net routes re-read 2026-12-23, Seedance 2.6 added 2026-12-23. Unit: USD per SECOND of output video, text-to-video, no video input, unless noted. Top-level official / useapi_routes / third_party_1080p_5s are Seedance 2.0 (schema unchanged since July); Seedance 2.5 lives in seedance_2_5 and Seedance 2.6 in seedance_2_6. Prices shift monthly — re-check the source before relying. Full write-up: https://useapi.net/docs/articles/seedance-2-api-pricing",
   "verified": "2026-11-13",
   "previous_verified": "2026-11-12",
   "official": {
@@ -14,7 +14,7 @@
     "notes": "Fast/Mini tiers cap at 720p (list price; the time-limited enterprise discount ended 2026-10-07). Audio included at no extra cost. Activation needs a prepaid resource pack (smallest $30.10 for 2.0, 90-day expiry, non-refundable). Individual limit 3 concurrent (180 requests/min); 4K 1 concurrent for everyone. Real-face reference inputs restricted to the model's own recent output, preset digital characters or verified real-person assets — at scale, an enterprise 'Advanced Creation Rights' contract from $14,000/yr or $1,400/mo. Volcano Engine (China) requires Chinese real-name and face verification."
   },
   "useapi_routes": {
-    "_about": "One useapi.net token drives all four. usd_per_second = generation cost on the route's headline MONTHLY plan; usd_per_second_yearly = the same plan billed yearly. Credit rates are from the useapi.net cost calculators; these are marginal costs per clip and assume you use the plan's credits.",
+    "_about": "One useapi.net token drives all three. usd_per_second = generation cost on the route's headline MONTHLY plan; usd_per_second_yearly = the same plan billed yearly. Credit rates are from the useapi.net cost calculators; these are marginal costs per clip and assume you use the plan's credits.",
     "subscription": "https://useapi.net/docs/subscription",
     "pixverse": {
       "docs": "https://useapi.net/docs/api-pixverse-v2/post-pixverse-videos-create-v4",
@@ -46,20 +46,6 @@
       "real_faces": false,
       "notes": "Plan prices and credit rates re-read 2026-12-13 (Dreamina price list and price metadata, US and CA), CAD converted at 0.7023. Dreamina lowered Seedance 2.0 at 720p and 1080p in December 2026. US accounts run 1080p and 4K too since 2026-10-23. 1080p is about $1.56 / 5s on US Advanced billed yearly, $1.62 on Canada yearly and $1.64 on either billed monthly (the cheapest verified 1080p on a monthly plan), against the official $1.87; 4K (from $3.99 / 5s on Canada yearly) costs more than the official $3.89. The 2.0 family rejects real human faces (Seedance 2.5 accepts them). Widest model range, the only route with the Seedance 1.x family."
     },
-    "minimax": {
-      "docs": "https://useapi.net/docs/api-minimax-v1/post-minimax-videos-create",
-      "pricing_docs": "https://useapi.net/docs/api-minimax-v1",
-      "plan": "MiniMax Max $216/mo (27,000 credits, $0.008/credit)",
-      "plan_master": "MiniMax Master $89/mo (10,500 credits, ~$0.00848/credit)",
-      "plan_yearly": "MiniMax Master billed yearly (~$0.00679/credit, back-derived from the article's $1.70 / $3.39 per 5s)",
-      "usd_per_credit": { "max_monthly": 0.008, "master_monthly": 0.0084762, "master_yearly": 0.006781 },
-      "credits_per_second": { "480p": 10, "720p": 21, "1080p": 50, "4k": 100 },
-      "usd_per_second": { "480p": 0.080, "720p": 0.168, "1080p": 0.400, "4k": 0.800 },
-      "usd_per_second_master_monthly": { "480p": 0.0848, "720p": 0.178, "1080p": 0.4238, "4k": 0.8476 },
-      "usd_per_second_yearly": { "480p": 0.06781, "720p": 0.142401, "1080p": 0.33905, "4k": 0.6781 },
-      "real_faces": "image references only",
-      "notes": "4K plus a deep reference-image workflow. Seedance is billed at half credits on paid plans (already reflected; 50 credits/s at 1080p, unchanged since July). MiniMax repriced its plans after July (Master was $79.99). Does not carry Seedance 2.5. The 10/21/50/100 credits a second are MiniMax's 50% Seedance 2.0 discount, which its plan page labels a limited-time offer (still active 2026-11-12); without it 1080p would be about $3.39 to $4.24 per 5 s. The credit rates are from the useapi.net MiniMax cost calculator; Hailuo publishes none."
-    },
     "runway": {
       "docs": "https://useapi.net/docs/api-runwayml-v1/post-runwayml-videos-create",
       "pricing_docs": "https://useapi.net/docs/api-runwayml-v1",
@@ -77,7 +63,6 @@
     { "vendor": "useapi.net (PixVerse route)", "usd_per_5s": 1.34, "usd_per_5s_high": 1.80, "verdict": "our route — consumer-account credits, Ultra yearly to Premium monthly", "source": "https://useapi.net/docs/api-pixverse-v2/post-pixverse-videos-create-v4" },
     { "vendor": "useapi.net (Runway route)", "usd_per_5s": 1.60, "usd_per_5s_high": 2.00, "verdict": "our route — Max plan, yearly to monthly", "source": "https://useapi.net/docs/api-runwayml-v1/post-runwayml-videos-create" },
     { "vendor": "useapi.net (Dreamina route)", "usd_per_5s": 1.56, "usd_per_5s_high": 1.64, "verdict": "our route: US Advanced billed yearly to Advanced monthly, read 2026-12-13", "source": "https://useapi.net/docs/api-dreamina-v1/post-dreamina-videos" },
-    { "vendor": "useapi.net (MiniMax route)", "usd_per_5s": 1.70, "usd_per_5s_high": 2.12, "verdict": "our route — Master yearly to Master monthly", "source": "https://useapi.net/docs/api-minimax-v1/post-minimax-videos-create" },
     { "vendor": "Segmind", "usd_per_5s": 1.97, "verdict": "just above official ($8.105 per million tokens x 243,000 tokens at 1080p, re-read 2026-11-13); no reseller is below official", "source": "https://www.segmind.com/models/seedance-2.0/pricing" },
     { "vendor": "Official BytePlus", "usd_per_5s": 1.87, "verdict": "the yardstick, matched exactly by OpenRouter's passthrough", "source": "https://docs.byteplus.com/en/docs/ModelArk/1544106" },
     { "vendor": "RunComfy", "usd_per_5s": 2.00, "verdict": "$0.40/s, down from $0.55 in July", "source": "https://www.runcomfy.com/models/bytedance/seedance-v2/pro" },
@@ -91,7 +76,7 @@
     { "vendor": "fal.ai", "usd_per_5s": 3.41, "verdict": "the market's default, and still the most expensive ($0.682/s, ~82% over ByteDance)", "source": "https://fal.ai/models/bytedance/seedance-2.0/text-to-video" }
   ],
   "seedance_2_5": {
-    "_about": "Seedance 2.5 (launched after the July edition). Same units and field shapes as the 2.0 blocks above. 4K on the official API since 2026-11-16; the useapi.net PixVerse route makes it at 2160p and the useapi.net Dreamina route at 4K on US and Canada accounts. ByteDance also sells Seedance 2.5 Flash at 480p/720p ($7.0 per million tokens), up to 30s per clip, up to 50 references (30 images, 10 videos, 10 audio). MiniMax does not carry it.",
+    "_about": "Seedance 2.5 (launched after the July edition). Same units and field shapes as the 2.0 blocks above. 4K on the official API since 2026-11-16; the useapi.net PixVerse route makes it at 2160p and the useapi.net Dreamina route at 4K on US and Canada accounts. ByteDance also sells Seedance 2.5 Flash at 480p/720p ($7.0 per million tokens), up to 30s per clip, up to 50 references (30 images, 10 videos, 10 audio).",
     "official": {
       "provider": "ByteDance (BytePlus ModelArk)",
       "billing": "per million tokens; tokens = width*height*24fps*seconds/1024",
@@ -168,7 +153,7 @@
     ]
   },
   "seedance_2_6": {
-    "_about": "Seedance 2.6, added 2026-12-23. Same units and field shapes as the 2.5 block: USD per second of output, text-to-video, no video input. The seconds of a reference video can be billed too. Runs on three useapi.net routes (MiniMax does not carry it), 4 to 30 seconds a clip. Route credits and plan prices: https://useapi.net/prices, read 2026-12-23. No reseller prices were read for 2.6.",
+    "_about": "Seedance 2.6, added 2026-12-23. Same units and field shapes as the 2.5 block: USD per second of output, text-to-video, no video input. The seconds of a reference video can be billed too. Runs on three useapi.net routes, 4 to 30 seconds a clip. Route credits and plan prices: https://useapi.net/prices, read 2026-12-23. No reseller prices were read for 2.6.",
     "verified": "2026-12-23",
     "official": {
       "provider": "ByteDance (BytePlus ModelArk)",

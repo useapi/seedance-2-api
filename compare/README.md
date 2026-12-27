@@ -1,8 +1,8 @@
-# Same prompt, four Seedance 2.0 routes
+# Same prompt, three Seedance 2.0 routes
 
 Full write-up: [Seedance 2.0 and 2.5 API Pricing: Every Route, Compared](https://useapi.net/docs/articles/seedance-2-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=seedance-2-api)
 
-`compare.mjs` sends one text-to-video prompt to all four Seedance 2.0 routes in parallel (PixVerse, Runway, Dreamina and MiniMax), polls each until the clip is ready, downloads it, and prints the generation time plus the per-clip cost from [`../pricing/pricing.json`](../pricing/pricing.json) (each route's monthly plan).
+`compare.mjs` sends one text-to-video prompt to all three Seedance 2.0 routes in parallel (PixVerse, Runway and Dreamina), polls each until the clip is ready, downloads it, and prints the generation time plus the per-clip cost from [`../pricing/pricing.json`](../pricing/pricing.json) (each route's monthly plan).
 
 ```bash
 node compare.mjs <API_TOKEN> 720p 5
@@ -17,10 +17,9 @@ Each route speaks a slightly different dialect of the same idea, handled for you
 | PixVerse | `seedance-2.0` | `prompt` | `quality` (`720p`) | `aspect_ratio` | `url` |
 | Runway | `seedance-2` | `text_prompt` | `resolution` (`720p`) | `aspect_ratio` | `artifacts[0].url` |
 | Dreamina | `seedance-2.0` | `prompt` | `resolution` (`720p`) | `ratio` | `response.videoUrl` |
-| MiniMax | `Seedance-2.0` | `prompt` | `resolution` (`720`, no "p") | `aspectRatio` | `downloadURL` |
 
 Notes worth knowing before you run it:
 
-- Dreamina serves 1080p and 4K on US and Canada accounts, and Runway bills 1080p in credits (40 credits/s; its Explore Mode makes 480p or 720p at no credits, only on the Unlimited plan, which Runway no longer sells, and this script does not use it). Use `720p` for a clean four-route comparison.
-- Dreamina rejects real human faces on Seedance 2.0 by moderation; PixVerse, MiniMax, and Runway are friendlier to real people (Dreamina does accept them on Seedance 2.6 and 2.5; see the article).
-- Multi-account setups can pin an account per service with the `PIXVERSE_EMAIL`, `RUNWAY_EMAIL`, `DREAMINA_ACCOUNT`, and `MINIMAX_ACCOUNT` environment variables. With one account per service, none are needed.
+- Dreamina serves 1080p and 4K on US and Canada accounts, and Runway bills 1080p in credits (40 credits/s; its Explore Mode makes 480p or 720p at no credits, only on the Unlimited plan, which Runway no longer sells, and this script does not use it). Use `720p` for a clean three-route comparison.
+- Dreamina rejects real human faces on Seedance 2.0 by moderation; PixVerse and Runway are friendlier to real people (Dreamina does accept them on Seedance 2.6 and 2.5; see the article).
+- Multi-account setups can pin an account per service with the `PIXVERSE_EMAIL`, `RUNWAY_EMAIL` and `DREAMINA_ACCOUNT` environment variables. With one account per service, none are needed.
